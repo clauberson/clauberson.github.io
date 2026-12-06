@@ -1,259 +1,36 @@
-<!DOCTYPE html>
+<!doctype html>
+<html lang="pt-BR">
 <head>
-    <title>Clauberson Pinheiro Engenheiro de Software Backend</title>
-    
-    <!-- Meta -->
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Currículo Clauberson Pinheiro Engenheiro de Software Backend">
-    <meta name="author" content="Clauberson Pinheiro">    
-    <meta property="og:title" content="Clauberson Pinheiro - Engenheiro de Software Backend">
-    <meta property="og:description" content="Currículo e informações profissionais de Clauberson Pinheiro, Engenheiro de Software Backend">
-    <meta property="og:image" content="https://clauberson.github.io/assets/images/profile.png">
-    <meta property="og:url" content="https://clauberson.github.io">
-    <link rel="shortcut icon" href="favicon.ico">  
-    <!-- Google Font -->
-    <link href='https://fonts.googleapis.com/css?family=Roboto:400,500,400italic,300italic,300,500italic,700,700italic,900,900italic' rel='stylesheet' type='text/css'>
-    <!-- FontAwesome JS -->
-    <script defer src="https://use.fontawesome.com/releases/v5.1.0/js/all.js" integrity="sha384-3LK/3kTpDE/Pkp8gTNp2gR/2gOiwQ6QaO7Td0zV76UFJVhqLl4Vl3KL1We6q6wR9" crossorigin="anonymous"></script>
-    <!-- Global CSS -->
-    <link rel="stylesheet" href="assets/plugins/bootstrap/css/bootstrap.min.css">   
-    <!-- Theme CSS -->  
-    <link id="theme-style" rel="stylesheet" href="assets/css/orbit-6.css">
-    <link rel="stylesheet" href="assets/css/dark-mode.css">
-</head> 
-
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clauberson Pinheiro — Engenharia de Software &amp; Open Source</title>
+<meta name="description" content="Portfólio de Clauberson Pinheiro: arquitetura de software, backend, sistemas Linux, segurança e engenharia criativa.">
+<meta property="og:title" content="Clauberson Pinheiro — Engenharia de Software">
+<meta property="og:description" content="Projetos, experiência e engenharia open source.">
+<meta property="og:url" content="https://clauberson.github.io/">
+<meta property="og:image" content="https://clauberson.github.io/assets/images/profile.png">
+<meta name="theme-color" content="#10131d">
+<link rel="icon" href="favicon.ico">
+<style>
+:root{color-scheme:dark;--bg:#10131d;--panel:#171c29;--line:#30384a;--ink:#f1f3fa;--muted:#aeb9ce;--accent:#c4b5fd;--blue:#8bc5ff;--focus:#e0d3ff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 2%,#27203d 0,transparent 35%),var(--bg);color:var(--ink);font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}a{color:var(--accent);text-underline-offset:4px}a:hover{color:#fff}a:focus-visible,button:focus-visible{outline:3px solid var(--focus);outline-offset:4px}img{display:block;max-width:100%}.wrap{width:min(1120px,calc(100% - 48px));margin:auto}.skip{position:absolute;top:-100px;left:12px;padding:10px;background:#fff;color:#10131d;z-index:9}.skip:focus{top:8px}.nav{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:24px 0;border-bottom:1px solid var(--line)}.mark{display:flex;gap:12px;align-items:center;color:var(--ink);text-decoration:none;font-weight:750}.monogram{display:grid;place-items:center;width:40px;height:40px;border:1px solid #7463a5;border-radius:12px;background:#231d3a;color:var(--accent);font-size:15px}.navlinks{display:flex;gap:22px;flex-wrap:wrap}.navlinks a{text-decoration:none;color:var(--muted);font-size:14px}.navlinks a:hover{color:var(--ink)}.hero{min-height:520px;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);align-items:center;gap:60px;padding:85px 0 72px}.eyebrow{color:var(--accent);text-transform:uppercase;letter-spacing:.16em;font-size:12px;font-weight:750}.hero h1{font-size:clamp(42px,6vw,76px);line-height:1.04;letter-spacing:-.055em;margin:16px 0 22px}.lead{font-size:clamp(17px,2vw,20px);max-width:620px;color:var(--muted)}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border:1px solid #55516b;border-radius:10px;text-decoration:none;font-weight:650;color:var(--ink)}.btn.primary{background:#b7a1fb;color:#161124;border-color:#b7a1fb}.btn.primary:hover{background:#dfd4ff;color:#161124}.btn:hover{border-color:var(--accent)}.hero-art{position:relative;min-height:320px;display:grid;place-items:center;background:linear-gradient(145deg,#1e2232,#251c3b);border:1px solid var(--line);border-radius:24px;overflow:hidden}.hero-art svg{width:100%;height:auto}.hero-label{position:absolute;bottom:18px;left:24px;font-size:12px;color:var(--muted);letter-spacing:.1em}.section{padding:64px 0;border-top:1px solid var(--line)}.section-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:28px}.section h2{font-size:clamp(27px,4vw,38px);line-height:1.15;letter-spacing:-.035em;margin:8px 0}.section-intro{color:var(--muted);max-width:640px;margin:12px 0}.projects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.project{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:18px;background:var(--panel);overflow:hidden}.project:hover{border-color:#7463a5}.project-image{aspect-ratio:16/9;object-fit:cover;width:100%;background:#151c2d;border-bottom:1px solid var(--line)}.project-illustration{aspect-ratio:16/9;display:grid;place-items:center;background:linear-gradient(135deg,#1a2438,#20213a);border-bottom:1px solid var(--line)}.project-illustration svg{width:62%;height:70%}.project-body{display:flex;flex-direction:column;flex:1;padding:24px}.project h3{font-size:23px;letter-spacing:-.025em;margin:9px 0}.project p{color:var(--muted);margin:0 0 18px}.tags{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:20px}.tags span{font:12px/1.4 ui-monospace,monospace;padding:5px 8px;border-radius:6px;color:#d2c8f8;background:#26243b}.project-link{margin-top:auto;font-weight:650}.focus-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}.focus{padding:20px;border:1px solid var(--line);border-radius:12px;background:#151a27}.focus h3{font-size:16px;margin:8px 0}.focus p{font-size:14px;color:var(--muted);margin:0}.about{display:grid;grid-template-columns:140px 1fr;gap:28px;align-items:start}.portrait{width:140px;aspect-ratio:1;object-fit:cover;border-radius:20px;border:1px solid var(--line)}.about p{color:var(--muted);max-width:760px}.fork-note{margin-top:22px;padding:20px 24px;border-left:3px solid #9c86df;background:#1a1e2d;border-radius:0 12px 12px 0;color:var(--muted)}.fork-note strong{color:var(--ink)}footer{border-top:1px solid var(--line);padding:32px 0 45px;color:var(--muted);font-size:14px}.footer-flex{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+@media(max-width:800px){.hero{grid-template-columns:1fr;gap:28px;padding:56px 0}.hero-art{min-height:0;max-height:290px}.focus-grid{grid-template-columns:repeat(2,1fr)}.section-head{display:block}.nav{align-items:flex-start;flex-wrap:wrap}.navlinks{gap:14px}.section{padding:45px 0}}@media(max-width:560px){.wrap{width:calc(100% - 32px)}.projects,.focus-grid{grid-template-columns:1fr}.about{grid-template-columns:1fr}.portrait{width:100px}.hero h1{font-size:43px}.hero-art{display:none}.project-body{padding:20px}.navlinks{font-size:13px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}@media print{body{background:white;color:black}.hero-art,.nav,.actions,.project-image,.project-illustration,footer{display:none}.section{padding:20px 0}.project,.focus{break-inside:avoid;background:white;color:black;border:1px solid #aaa}.project p,.focus p,.about p,.lead,.section-intro,.fork-note{color:#333}a{color:#222}}
+</style>
+</head>
 <body>
-    <button id="dark-mode-toggle" class="btn btn-light" style="position: fixed; top: 10px; right: 10px; z-index: 1000;">Modo Escuro</button>
-    <div class="wrapper">
-        <div class="sidebar-wrapper">
-            <div class="profile-container">
-                <img class="profile" src="assets/images/profile.png" alt="Foto de Clauberson Pinheiro" />
-                <h1 class="name">Clauberson Pinheiro</h1>
-                <h3 class="tagline">Analista de Sistemas Sênior</h3>
-            </div><!--//profile-container-->
-            
-            <div class="contact-container container-block">
-                <ul class="list-unstyled contact-list">
-                    <li class="email"><i class="fas fa-envelope"></i><a href="mailto: claubersonpinheiro@gmail.com">claubersonpinheiro@gmail.com</a></li>
-                    <li class="phone"><i class="fas fa-phone"></i><a href="tel:(21) 98308 7630">(21) 98308 7630</a></li>
-                    <!--
-                    <li class="website"><i class="fas fa-globe"></i><a href="#" target="_blank">portfoliosite.com</a></li>
-                    -->
-                    <li class="linkedin"><i class="fab fa-linkedin-in"></i><a href="https://www.linkedin.com/in/clauberson-pinheiro-714713142/" target="_blank">linkedin.com/in/clauberson-pinheiro</a></li>
-                    <li class="github"><i class="fab fa-github"></i><a href="https://github.com/clauberson" target="_blank">github.com/clauberson</a></li>
-                    <!--
-                    <li class="twitter"><i class="fab fa-twitter"></i><a href="#" target="_blank">@twittername</a></li>
-                    -->
-                </ul>
-            </div><!--//contact-container-->
-            <div class="education-container container-block">
-                <h2 class="container-block-title">Educação</h2>
-                <div class="item">
-                    <h4 class="degree">Bacharel em Sistemas de Informação</h4>
-                    <h5 class="meta">Universidade Salgado de Oliveira</h5>
-                    <!-- <div class="time">2011 - 2012</div> -->
-                </div><!--//item-->
-                <div class="item">
-                    <h4 class="degree">Pós-graduação em Engenharia de Software</h4>
-                    <h5 class="meta">Pontifícia Universidade Católica</h5>
-                    <!-- <div class="time">2007 - 2011</div> -->
-                </div><!--//item-->
-            </div><!--//education-container-->
-            
-            <div class="languages-container container-block">
-                <h2 class="container-block-title">Linguagens</h2>
-                <ul class="list-unstyled interests-list">
-                    <li>Português <span class="lang-desc">(Nativo)</span></li>
-                    <li>Inglês <span class="lang-desc">(Intermediário)</span></li>
-                    <!-- <li>Spanish <span class="lang-desc">(Professional)</span></li> -->
-                </ul>
-            </div><!--//interests-->
-            
-            <div class="interests-container container-block">
-                <h2 class="container-block-title">Interesses</h2>
-                <ul class="list-unstyled interests-list">
-                    <li>Desenvolvimento de Sistemas</li>
-                    <li>Arquitetura de Sistemas</li>
-                    <li>Aprendizado de Máquina</li>
-                </ul>
-            </div><!--//interests-->
-            
-        </div><!--//sidebar-wrapper-->
-        
-        <div class="main-wrapper">
-            
-            <section class="section summary-section">
-                <h2 class="section-title"><span class="icon-holder"><i class="fas fa-user"></i></span>Resumo Profissional</h2>
-                <div class="summary">
-                    <p>Experiência com análise, desenvolvimento, banco de dados e modelagem de sistemas. Agilidade e capacidade de adaptação a novas situações. Conhecimento das principais tecnologias que norteiam o mercado.</p>
-                </div><!--//summary-->
-            </section><!--//section-->
-            
-            <section class="section experiences-section">
-                <h2 class="section-title"><span class="icon-holder"><i class="fas fa-briefcase"></i></span>Experiências Profissionais</h2>
-                
-                <div class="item">
-                    <div class="meta">
-                        <div class="upper-row">
-                            <h3 class="job-title">Engenheiro de Software</h3>
-                            <div class="time">19/04/2021 - Atualmente</div>
-                        </div><!--//upper-row-->
-                        <div class="company">SmartDev</div>
-                    </div><!--//meta-->
-                    <div class="details">
-                        <p>Principais atividades exercidas: Líder técnico e desenvolvedor de software.</p>  
-                        <p>Ferramentas utilizadas: Java 11, GCP, Spring Boot, Spring MVC, JavaScript, AngularJS.</p>
-                    </div><!--//details-->
-                </div><!--//item-->
-
-                <div class="item">
-                    <div class="meta">
-                        <div class="upper-row">
-                            <h3 class="job-title">Consultor de TI</h3>
-                            <div class="time">02/01/2018 - 09/04/2021</div>
-                        </div><!--//upper-row-->
-                        <div class="company">Fornax Consultoria</div>
-                    </div><!--//meta-->
-                    <div class="details">
-                        <p>Principais atividades exercidas: Líder técnico e desenvolvedor de software.</p>  
-                        <p>Ferramentas utilizadas: Java 8, Spring Boot, Spring MVC, JavaScript, AngularJS.</p>
-                    </div><!--//details-->
-                </div><!--//item-->
-                
-                <div class="item">
-                    <div class="meta">
-                        <div class="upper-row">
-                            <h3 class="job-title">Analista de Sistemas Sênior</h3>
-                            <div class="time">21/11/2016 - 29/07/2017</div>
-                        </div><!--//upper-row-->
-                        <div class="company">Persist Solutions</div>
-                    </div><!--//meta-->
-                    <div class="details">
-                        <p>Principais atividades exercidas: Análise e desenvolvimento de software, definição de padrões e arquitetura, modelagem de sistema, testes automatizados, integração entre sistemas.</p>  
-                        <p>Ferramentas utilizadas: Principais tecnologias Java, Struts 2, Spring MVC, EJB 3, SOA, IBM MQ, PL/SQL, Oracle.</p>
-                        
-                    </div><!--//details-->
-                </div><!--//item-->
-                
-                <div class="item">
-                    <div class="meta">
-                        <div class="upper-row">
-                            <h3 class="job-title">Analista de Sistemas Sênior</h3>
-                            <div class="time">03/09/2012 -  31/08/2016</div>
-                        </div><!--//upper-row-->
-                        <div class="company">BRQ IT Service</div>
-                    </div><!--//meta-->
-                    <div class="details">
-                        <p>Principais atividades exercidas: Análise e desenvolvimento de software, definição de padrões de arquitetura, modelagem de sistema, testes automatizados, uso de metodologias ágeis Kanban/Scrum.</p>  
-                        <p>Principais tecnologias Java, Grails, Git, JavaScript, AngularJS, Node.js, SQL Server, SGBD Oracle e MySql.</p>
-                    </div><!--//details-->
-                </div><!--//item-->
-                
-            </section><!--//section-->
-            
-            <section class="section projects-section">
-                <h2 class="section-title"><span class="icon-holder"><i class="fas fa-archive"></i></span>Projetos</h2>
-                <div class="intro">
-                    <p>Alguns dos projetos que participei:</p>
-                </div><!--//intro-->
-                <div class="item">
-                    <span class="project-title">Shere.eat</span> - 
-                    <span class="project-tagline">Sistema web / mobile desenvolvido com as tecnologias Node.js, ReactJS, React Native e arquiterura de microserviços.</span> 
-                </div><!--//item-->
-                <div class="item">
-                    <span class="project-title">Frota</span> - 
-                    <span class="project-tagline">Sistema web desenvolvido as tecnologias em Java 8, AngularJS, Bootstrap. </span>
-                </div><!--//item-->
-                <div class="item">
-                    <span class="project-title">Sipen</span> - 
-                    <span class="project-tagline">Sistema web desenvolvido as tecnologias Grails, JQuery, Bootstrap. </span>
-                </div><!--//item-->
-                <div class="item">
-                    <span class="project-title">Venda Cartão</span> - 
-                    <span class="project-tagline">Sistema web desenvolvido as tecnologias em Java, Struts 2, Spring MVC, EJB 3, SOA, IBM MQ.</span>
-                </div><!--//item-->
-                <div class="item">
-                    <span class="project-title">VIGRES</span> - 
-                    <span class="project-tagline">Sistema web desenvolvido as tecnologias Grails, Dojo Toolkit, highcharts.</span>
-                </div><!--//item-->
-            </section><!--//section-->
-            
-            <section class="skills-section section">
-                <h2 class="section-title"><span class="icon-holder"><i class="fas fa-rocket"></i></span>Skills &amp; Proficiency</h2>
-                <div class="skillset">        
-                    <div class="item">
-                        <h3 class="level-title">Java</h3>
-                        <div class="progress level-bar">
-						    <div class="progress-bar theme-progress-bar" role="progressbar" style="width: 99%" aria-valuenow="99" aria-valuemin="0" aria-valuemax="100"></div>
-						</div>                               
-                    </div><!--//item-->
-                    
-                    <div class="item">
-                        <h3 class="level-title">Javascript &amp; jQuery</h3>
-                        <div class="progress level-bar">
-						    <div class="progress-bar theme-progress-bar" role="progressbar" style="width: 98%" aria-valuenow="98" aria-valuemin="0" aria-valuemax="100"></div>
-						</div>                              
-                    </div><!--//item-->
-                    
-                    <div class="item">
-                        <h3 class="level-title">Angular</h3>
-                        <div class="progress level-bar">
-						    <div class="progress-bar theme-progress-bar" role="progressbar" style="width: 98%" aria-valuenow="98" aria-valuemin="0" aria-valuemax="100"></div>
-						</div>                                 
-                    </div><!--//item-->
-                    
-                    <div class="item">
-                        <h3 class="level-title">HTML5 &amp; CSS</h3>
-                        <div class="progress level-bar">
-							    <div class="progress-bar theme-progress-bar" role="progressbar" style="width: 95%" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100"></div>
-						</div>                                
-                    </div><!--//item-->
-                    
-                    <div class="item">
-                        <h3 class="level-title">Node.JS</h3>
-                        <div class="progress level-bar">
-						    <div class="progress-bar theme-progress-bar" role="progressbar" style="width: 95%" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100"></div>
-						</div>                                  
-                    </div><!--//item-->
-                    
-                    <div class="item">
-                        <h3 class="level-title">React JS</h3>
-                        <div class="progress level-bar">
-						    <div class="progress-bar theme-progress-bar" role="progressbar" style="width: 90%" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
-						</div>                                 
-                    </div><!--//item-->
-                    
-                </div>  
-            </section><!--//skills-section-->
-            
-        </div><!--//main-body-->
-    </div>
- 
-    <footer class="footer">
-        <div class="text-center">
-                
-                
-        </div><!--//container-->
-    </footer><!--//footer-->
-
-    <script>
-        (function() {
-            var btn = document.getElementById('dark-mode-toggle');
-            var stored = localStorage.getItem('theme');
-            if (stored === 'dark') {
-                document.body.classList.add('dark-mode');
-                btn.textContent = 'Modo Claro';
-            }
-            btn.addEventListener('click', function() {
-                var isDark = document.body.classList.toggle('dark-mode');
-                btn.textContent = isDark ? 'Modo Claro' : 'Modo Escuro';
-                localStorage.setItem('theme', isDark ? 'dark' : 'light');
-            });
-        })();
-    </script>
-
-</body>
-</html>
-
+<a class="skip" href="#main">Ir para o conteúdo</a>
+<header class="wrap nav"><a class="mark" href="#inicio"><span class="monogram" aria-hidden="true">CP.</span> Clauberson Pinheiro</a><nav class="navlinks" aria-label="Navegação principal"><a href="#projetos">Projetos</a><a href="#engenharia">Engenharia</a><a href="#sobre">Sobre</a><a href="resume.html">Currículo</a><a href="https://github.com/clauberson">GitHub ↗</a></nav></header>
+<main id="main" class="wrap">
+<section class="hero" id="inicio" aria-labelledby="intro-title"><div><span class="eyebrow">Engenharia de software / Open source</span><h1 id="intro-title">Software com propósito. Engenharia com profundidade.</h1><p class="lead">Sou Clauberson Pinheiro. Desenvolvo soluções e exploro arquitetura de software, sistemas Linux, segurança e aplicações interativas — com foco em confiabilidade e aprendizado compartilhado.</p><div class="actions"><a class="btn primary" href="#projetos">Explorar projetos ↓</a><a class="btn" href="resume.html">Ver currículo ↗</a></div></div>
+<div class="hero-art" aria-hidden="true"><svg viewBox="0 0 420 330" fill="none" xmlns="http://www.w3.org/2000/svg"><defs><pattern id="grid" width="27" height="27" patternUnits="userSpaceOnUse"><path d="M27 0H0V27" stroke="#7864b0" stroke-opacity=".17"/></pattern><linearGradient id="accent"><stop stop-color="#c4b5fd"/><stop offset="1" stop-color="#8bc5ff"/></linearGradient></defs><rect width="420" height="330" fill="url(#grid)"/><g stroke="#a78bfa" stroke-opacity=".55" stroke-width="1.5"><path d="M0 65H104L149 110H258L313 55H420M0 170H83L132 219H275L331 163H420M0 267H101L151 217M258 110L306 158H420"/><path d="M210 35L322 100V230L210 295L98 230V100Z"/><path d="M210 67L294 116V214L210 263L126 214V116Z" stroke-opacity=".8"/></g><g fill="#c4b5fd"><circle cx="104" cy="65" r="4"/><circle cx="149" cy="110" r="4"/><circle cx="258" cy="110" r="4"/><circle cx="132" cy="219" r="4"/><circle cx="275" cy="219" r="4"/><circle cx="331" cy="163" r="4"/></g><path d="M181 139L154 165L181 191M239 139L266 165L239 191M225 127L195 203" stroke="url(#accent)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="hero-label">SYSTEMS / ARCHITECTURE / INNOVATION</span></div></section>
+<section class="section" id="projetos"><div class="section-head"><div><span class="eyebrow">Trabalhos selecionados</span><h2>Projetos em destaque</h2><p class="section-intro">Da visualização científica à programação de baixo nível: projetos com documentação, código e experimentação técnica.</p></div><a href="https://github.com/clauberson?tab=repositories">Todos os repositórios ↗</a></div>
+<div class="projects">
+<article class="project"><img class="project-image" src="https://raw.githubusercontent.com/clauberson/sistema-solar/HEAD/docs/media/demonstracao.jpg" alt="Prévia do simulador astronômico Sistema Solar V3" loading="lazy"><div class="project-body"><span class="eyebrow">Visualização científica</span><h3>Sistema Solar V3</h3><p>Simulador 3D com controle temporal, escalas científicas e integração opcional de efemérides com JPL Horizons.</p><div class="tags"><span>Three.js</span><span>WebGL</span><span>Playwright</span></div><a class="project-link" href="https://github.com/clauberson/sistema-solar">Código, arquitetura e demonstração ↗</a></div></article>
+<article class="project"><img class="project-image" src="https://raw.githubusercontent.com/clauberson/farol-de-nevoa/HEAD/docs/capturas.png" alt="Capturas das fases do jogo Farol de Névoa" loading="lazy"><div class="project-body"><span class="eyebrow">Engenharia de jogos</span><h3>Farol de Névoa</h3><p>Plataforma 3D nativa para Linux com seis fases, física de passo fixo, áudio procedural e persistência do progresso.</p><div class="tags"><span>C++17</span><span>OpenGL</span><span>GLFW</span></div><a class="project-link" href="https://github.com/clauberson/farol-de-nevoa">Código e instruções de compilação ↗</a></div></article>
+<article class="project"><div class="project-illustration" aria-hidden="true"><svg viewBox="0 0 300 150" fill="none"><g stroke="#8bc5ff" stroke-width="2"><rect x="12" y="45" width="78" height="60" rx="9"/><rect x="111" y="45" width="78" height="60" rx="9"/><rect x="210" y="45" width="78" height="60" rx="9"/><path d="M90 75H111M189 75H210"/></g><g fill="#dce9ff" font-family="monospace" font-size="14" text-anchor="middle"><text x="51" y="80">JAVA</text><text x="150" y="80">AOT</text><text x="249" y="80">NATIVE</text></g></svg></div><div class="project-body"><span class="eyebrow">Backend e runtime</span><h3>Spring Boot Native</h3><p>Adaptação da aplicação RealWorld para compilação nativa com GraalVM, Java 17 e Spring Boot 3, com atribuição ao projeto original.</p><div class="tags"><span>Java 17</span><span>Spring Boot 3</span><span>GraalVM</span></div><a class="project-link" href="https://github.com/clauberson/spring-boot-native">Código e documentação ↗</a></div></article>
+<article class="project"><div class="project-illustration" aria-hidden="true"><svg viewBox="0 0 300 150" fill="none"><circle cx="245" cy="22" r="11" fill="#8bc5ff"/><g stroke="#8795b2" stroke-width="2"><path d="M25 115H107V92H174V63H270"/><path d="M25 123H107M122 100H174M190 71H270"/></g><rect x="70" y="86" width="15" height="24" rx="3" fill="#c4b5fd"/><circle cx="77.5" cy="80" r="8" fill="#e2d9ff"/><rect x="213" y="40" width="6" height="18" fill="#8bc5ff"/></svg></div><div class="project-body"><span class="eyebrow">Programação de baixo nível</span><h3>TATE — Estação à deriva</h3><p>Protótipo de jogo nativo em C17 e X11 com três fases e verificação automatizada sem servidor gráfico.</p><div class="tags"><span>C17</span><span>X11</span><span>Linux</span></div><a class="project-link" href="https://github.com/clauberson/tate">Código e instruções de compilação ↗</a></div></article>
+</div><div class="fork-note"><strong>Exploração open source:</strong> <a href="https://github.com/clauberson/ARTEX">ARTEX</a> é um fork comunitário de uma plataforma de testes de segurança autorizados assistidos por IA. A autoria original e o licenciamento são preservados; não é apresentado como um projeto autoral.</div></section>
+<section class="section" id="engenharia"><span class="eyebrow">Áreas de atuação e estudo</span><h2>Engenharia em diferentes camadas</h2><div class="focus-grid"><article class="focus"><h3>Arquitetura &amp; backend</h3><p>Java, Spring, integração de sistemas, APIs e sistemas distribuídos.</p></article><article class="focus"><h3>Sistemas &amp; Linux</h3><p>C/C++, automação, execução nativa e desempenho.</p></article><article class="focus"><h3>Segurança &amp; IA</h3><p>Entrega segura de software, agentes de IA e ferramentas locais.</p></article><article class="focus"><h3>Engenharia criativa</h3><p>Computação gráfica, visualização científica e jogos.</p></article></div></section>
+<section class="section" id="sobre"><span class="eyebrow">Sobre</span><h2>Experiência e formação</h2><div class="about"><img class="portrait" src="assets/images/profile.png" alt="Foto de perfil de Clauberson Pinheiro" loading="lazy"><div><p>Engenheiro de software com experiência em desenvolvimento backend, liderança técnica, definição de padrões de arquitetura e integração entre sistemas. Bacharel em Sistemas de Informação e pós-graduado em Engenharia de Software.</p><p>O currículo completo mantém o histórico de experiências profissionais, formação e projetos corporativos.</p><div class="actions"><a class="btn" href="resume.html">Currículo completo ↗</a><a class="btn" href="https://www.linkedin.com/in/clauberson-pinheiro-714713142/">LinkedIn ↗</a><a class="btn" href="https://github.com/clauberson">GitHub ↗</a></div></div></div></section>
+</main><footer class="wrap footer-flex"><span>Clauberson Pinheiro · Portfólio de engenharia</span><span><a href="https://github.com/clauberson/clauberson.github.io">Código do site</a> · <a href="#inicio">Voltar ao início ↑</a></span></footer>
+</body></html>
